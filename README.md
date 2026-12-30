@@ -36,6 +36,7 @@ The drawings follow the method of *sona*, the sand drawings of the Chokwe and th
 - J. H. Przytycki, [History of Knot Theory](https://arxiv.org/abs/math/0703096), which has the photograph of the seal I worked from
 - Henri Frankfort, *Cylinder Seals* (1939), pp. 71–72, with a drawing of the Fara sealing after Heinrich
 - Louvre, [lamp lid AO 12843](https://collections.louvre.fr/en/ark:/53355/cl010137483)
+- A. Thomas and L. Colonna d'Istria, [article on the temple of Ningešzida at Girsu](https://orbi.uliege.be/handle/2268/239456), *Akkadica* 140 (2019), pp. 105–148
 - D. G. Hogarth, [Hittite Seals](https://archive.org/details/hittitesealswith00hogauoft) (1920), no. 13; `aleppo.jpg` is cropped from its plate I (public domain)
 - Paulus Gerdes, *Sona Geometry from Angola* (2006), the main study of the mathematics of sona, which I know only through others' summaries
 
